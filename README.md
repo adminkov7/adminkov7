@@ -1,10 +1,27 @@
 ### Hi there, I'm Oleg Klenitsky (adminkov7) 👋
-**Engineer-designer-technologist of electronic computing machines** from Minsk, Belarus, building zero-bloat WordPress plugins.
+
+**Engineer-designer-technologist of electronic computing machines** from Minsk, Belarus.  
+I build self-contained, zero-bloat plugins for WordPress with a focus on client-side execution, native PHP 8+ architecture, and real-time media technologies.
+
+---
 
 ### 🚀 Featured WordPress Plugins
-* **[LiteWebSynth](https://github.com)**: Browser-based GM/GS/XG synthesizer and MIDI sequencer.
-* **[WP-WebRTC2](https://github.com)**: P2P video conferencing and file sharing.
-* **[SiteWatchman Pro](https://github.com)**: Lightweight system administration and security telemetry.
+
+| Plugin | Description | Latest Release | WordPress.org |
+| :--- | :--- | :---: | :---: |
+| **[LiteWebSynth](https://github.com)** | Browser-based GM/GS/XG synthesizer, multi-track MIDI sequencer, sheet music viewer & local AI Audio-to-MIDI converter (Web Audio API + TensorFlow.js). | [![Release](https://shields.io)](https://github.com/releases/latest) | [Plugin Page](https://wordpress.org) |
+| **[WP-WebRTC2](https://github.com)** | Self-contained P2P video conferencing, screen sharing, file transfer & interactive whiteboard with zero external signaling servers (native PHP STUN + SSE). | [![Release](https://shields.io)](https://github.com/releases/latest) | [Plugin Page](https://wordpress.org) |
+| **[SiteWatchman Pro](https://github.com)** | Lightweight system administration, security telemetry, token-level PHP file validator (`token_get_all`) & `wp-cron` manager. | [![Release](https://shields.io)](https://github.com/releases/latest) | [Plugin Page](https://wordpress.org) |
+
+---
+
+### 🛠 Core Engineering Principles
+* **Zero External Server Bloat:** All DSP audio synthesis, ML inference, and P2P signaling run natively in the browser or directly via lightweight PHP 8+ modules.
+* **Dependency-Free Codebase:** Clean, modular PHP & Vanilla JavaScript without heavy Composer or npm dependency chains.
+
+---
 
 ### 🌐 Links & Support
-* **Website:** [adminkov.bcr.by](https://bcr.by) | **Support:** [adminkov.bcr.by/support](https://bcr.by/support/) | **Email:** klenitskiy.oleg@mail.ru
+* **Website & Documentation:** [adminkov.bcr.by](https://bcr.by)
+* **Support Portal:** [adminkov.bcr.by/support](https://bcr.by/support/)
+* **Email:** klenitskiy.oleg@mail.ru
