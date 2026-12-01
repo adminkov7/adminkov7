@@ -1,4 +1,4 @@
-### Hi there, I'm Oleg Klenitsky (adminkov7) 👋
+### Hi there, I'm Oleg Klenitsky (adminkov) 👋
 
 **Engineer-designer-technologist of electronic computing machines** from Minsk, Belarus.  
 I build self-contained, zero-bloat plugins for WordPress with a focus on client-side execution, native PHP 8+ architecture, and real-time media technologies.
