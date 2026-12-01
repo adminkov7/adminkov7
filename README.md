@@ -22,6 +22,6 @@ I build self-contained, zero-bloat plugins for WordPress with a focus on client-
 ---
 
 ### 🌐 Links & Support
-* **Website & Documentation:** [adminkov.bcr.by](https://bcr.by)
-* **Support Portal:** [adminkov.bcr.by/support](https://bcr.by/support/)
+* **Website & Documentation:** [https://adminkov.bcr.by](https://adminkov.bcr.by)
+* **Support Portal:** [https://adminkov.bcr.by/support](https://adminkov.bcr.by/support/)
 * **Email:** klenitskiy.oleg@mail.ru
