@@ -34,14 +34,14 @@ Choosing a dependency-free, self-contained architecture involves deliberate engi
 ---
 ### 📚 Engineering Deep-Dive Series: *Zero-Bloat Engineering in WordPress*
 
-Explore my four-part technical series on architectural decisions and low-level implementations on [Hashnode](https://adminkovhashnodedev.hashnode.dev/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-token-level-security-without-external-servers):
+Explore my four-part technical series on architectural decisions and low-level implementations (full index on [DEV Community](https://dev.to)):
 
-1. [P2P Video Conferencing, Browser MIDI DAW & Token-Level Security](https://adminkovhashnodedev.hashnode.dev/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-token-level-security-without-external-servers)
-2. [Under the Hood of a Browser DAW: Three-Thread MIDI Synthesizer & SoundFont Engine](https://adminkovhashnodedev.hashnode.dev/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-without-external-libraries)
-3. [WebRTC Without External Signaling Servers: WP-WebRTC2](https://adminkovhashnodedev.hashnode.dev/webrtc-without-external-signaling-servers-under-the-hood-of-wp-webrtc2)
-4. [Zero-Bloat WAF in WordPress: Pure PHP Attack Analyzer & IPS Engine](https://adminkovhashnodedev.hashnode.dev/series/zero-bloat-engineering-in-wordpress)
+1. **Overview:** [P2P Video Conferencing, Browser MIDI DAW & Token-Level Security](https://dev.to/adminkov7/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-4g5i)
+2. **LiteWebSynth:** [Under the Hood of a Browser DAW & SoundFont Engine](https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m)
+3. **WP-WebRTC2:** [WebRTC Without External Signaling Servers](https://dev.to/adminkov7/webrtc-without-external-signaling-servers-under-the-hood-of-wp-webrtc2-1842)
+4. **SiteWatchman Pro:** [Zero-Bloat WAF & Pure PHP Attack Analyzer](https://dev.to/adminkov7/zero-bloat-waf-in-wordpress-building-a-pure-php-attack-analyzer-ips-engine-549m)
 
-*Also available on [DEV Community](https://dev.to) and [Medium](https://medium.com).*
+*Also available on [Hashnode](https://adminkovhashnodedev.hashnode.dev/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-token-level-security-without-external-servers) and [Medium](https://medium.com/@klenitskiy.oleg/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-4edb7301a1ae?postPublishedType=initial).*
 ---
 
 ### 🌐 Links & Support
