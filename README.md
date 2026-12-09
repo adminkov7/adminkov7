@@ -42,6 +42,7 @@ Explore my four-part technical series on architectural decisions and low-level i
 4. **SiteWatchman Pro:** [Zero-Bloat WAF & Pure PHP Attack Analyzer](https://dev.to/adminkov7/zero-bloat-waf-in-wordpress-building-a-pure-php-attack-analyzer-ips-engine-549m)
 
 *Also available on [Hashnode](https://adminkovhashnodedev.hashnode.dev/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-token-level-security-without-external-servers) and [Medium](https://medium.com/@klenitskiy.oleg/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-4edb7301a1ae?postPublishedType=initial).*
+
 ---
 
 ### 🌐 Links & Support
