@@ -22,6 +22,17 @@ I build self-contained, zero-bloat plugins for WordPress with a focus on client-
 
 ---
 
+### ⚖️ Architectural Limitations & Trade-offs
+
+Choosing a dependency-free, self-contained architecture involves deliberate engineering trade-offs. These plugins are built for autonomy and predictability rather than hyperscale cloud orchestration:
+
+- **LAMP/LEMP Concurrency Ceiling (WP-WebRTC2 & SiteWatchman):** Standard PHP-FPM workers are not designed for thousands of simultaneous long-lived Server-Sent Events (SSE) connections or high-frequency `.htaccess` rewrites. While this runs effortlessly out of the box on shared and VPS hosting for small-to-medium teams, high-concurrency deployments should pair it with an external TURN server and edge-level rate limiting (e.g., Nginx or Cloudflare).
+- **Signature-Based WAF Boundaries (SiteWatchman):** The pure PHP Attack Analyzer uses a deterministic regex matrix and multi-pass URL decoding to block common scanners, brute-force floods, and injection vectors with zero external latency. However, it is not a replacement for deep behavioral analysis or full OWASP Core Rule Set (CRS) engines like ModSecurity when facing targeted zero-day obfuscation.
+- **Client-Side Hardware Dependency (LiteWebSynth):** Offloading multi-threaded WebAudio synthesis and TensorFlow.js Audio-to-MIDI inference to the browser eliminates server GPU/CPU load and preserves user privacy, but real-time DSP performance depends directly on the visitor's local CPU and browser AudioWorklet support.
+- **Mesh Topology Limits (WP-WebRTC2):** True peer-to-peer WebRTC without an SFU (Selective Forwarding Unit) media server avoids recurring infrastructure costs and ensures end-to-end privacy, making it ideal for 1-on-1 calls and small group sessions rather than large multi-hundred-participant webinars.
+
+---
+
 ### 🌐 Links & Support
 * **Website & Documentation:** [https://adminkov.bcr.by](https://adminkov.bcr.by)
 * **Support Portal:** [https://adminkov.bcr.by/support](https://adminkov.bcr.by/support/)
