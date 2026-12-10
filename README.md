@@ -34,7 +34,7 @@ Choosing a dependency-free, self-contained architecture involves deliberate engi
 ---
 ### 📚 Engineering Deep-Dive Series: *Zero-Bloat Engineering in WordPress*
 
-Explore my four-part technical series on architectural decisions and low-level implementations (full index on [DEV Community](https://dev.to)):
+Explore my four-part technical series on architectural decisions and low-level implementations (full index on [DEV Community](https://dev.to/adminkov7/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-4g5i)):
 
 1. **Overview:** [P2P Video Conferencing, Browser MIDI DAW & Token-Level Security](https://dev.to/adminkov7/zero-bloat-engineering-in-wordpress-how-i-built-p2p-video-conferencing-a-browser-midi-daw-and-4g5i)
 2. **LiteWebSynth:** [Under the Hood of a Browser DAW & SoundFont Engine](https://dev.to/adminkov7/under-the-hood-of-a-browser-daw-building-a-three-thread-midi-synthesizer-soundfont-engine-2b3m)
