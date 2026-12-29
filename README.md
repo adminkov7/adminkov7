@@ -45,6 +45,7 @@ Explore my nine-part technical series on architectural decisions and low-level i
 7. **SiteWatchman Pro:** Pure-PHP Multi-Provider Geolocation & Geo-Spoofing Detection
 8. **WP-WebRTC2:** Architecting End-to-End WebRTC Call Statistics & Paired Session Logs
 9. **WP-WebRTC2:** Dynamic STUN Server Selection: Building a Pure-PHP RFC 5389 Client
+10. **LiteWebSynth:** Dual-Engine Web Audio Synthesis & Binary SoundFont2 Patcher
 
 *Also available as full series on [Hashnode](https://adminkovhashnodedev.hashnode.dev/) and [Medium](https://medium.com/@klenitskiy.oleg).*
 
